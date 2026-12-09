@@ -7,7 +7,7 @@ category: "Economía & Riego"
 image: "/images/articulos/riego-sudoeste-portada.jpg"
 ---
 
-La variabilidad climática y la irregularidad de las precipitaciones continúan siendo los principales factores de riesgo para la agricultura extensiva en la región pampeana[cite: 16]. En zonas como el sudoeste bonaerense, donde los meses estivales concentran altas temperaturas y un marcado déficit hídrico en momentos críticos de los cultivos, la planificación basada exclusivamente en la lluvia es una apuesta de alto riesgo. 
+La variabilidad climática y la irregularidad de las precipitaciones continúan siendo los principales factores de riesgo para la agricultura extensiva en la región pampeana. En zonas como el sudoeste bonaerense, donde los meses estivales concentran altas temperaturas y un marcado déficit hídrico en momentos críticos de los cultivos, la planificación basada exclusivamente en la lluvia es una apuesta de alto riesgo. 
 
 Frente a este escenario, un reciente trabajo final de la carrera de Economía y Administración Agrarias de la Facultad de Agronomía de la UBA (FAUBA), desarrollado por el Ing. Agr. Miguel Díaz Vega bajo la dirección de los Dres. Jorge Néstor Dominguez y Alan Villegas Peña, pone bajo la lupa económica una solución concreta: **el riego complementario mediante sistemas de pivote central**.
 

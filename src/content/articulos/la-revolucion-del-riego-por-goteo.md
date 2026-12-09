@@ -14,19 +14,19 @@ En este escenario, el **riego por goteo** se consolidó indiscutiblemente como u
 ## Anatomía de un Sistema de Alta Eficiencia
 
 Un equipo de riego localizado moderno no es solo una red de mangueras; es una compleja infraestructura hidráulica y agronómica que integra componentes clave:
-* **Fuente de agua y sistema de bombeo:** Ya sea desde perforaciones subterráneas o reservorios superficiales.
-* **Cabezal de filtrado:** El corazón defensivo del sistema, vital para retener partículas minerales, orgánicas o precipitados químicos.
-* **Red de distribución y automatización:** Tuberías principales, secundarias, terciarias y laterales portaemisores gobernadas por válvulas hidráulicas, solenoides y controladores.
-* **Emisores de última generación:** Diseñados para regular caudales milimétricos bajo estrictos regímenes turbulentos o autocompensantes.
+- **Fuente de agua y sistema de bombeo:** Ya sea desde perforaciones subterráneas o reservorios superficiales.
+- **Cabezal de filtrado:** El corazón defensivo del sistema, vital para retener partículas minerales, orgánicas o precipitados químicos.
+- **Red de distribución y automatización:** Tuberías principales, secundarias, terciarias y laterales portaemisores gobernadas por válvulas hidráulicas, solenoides y controladores.
+- **Emisores de última generación:** Diseñados para regular caudales milimétricos bajo estrictos regímenes turbulentos o autocompensantes.
 
 ### ¿Gotero normal o autocompensado?
-La elección del emisor define el éxito del proyecto en lotes complejos. Mientras que los goteros tradicionales dependen directamente de las variaciones de presión, los **goteros autocompensantes** incorporan una membrana interna inteligente que se deforma al aumentar la presión, cerrándose levemente para garantizar un caudal constante[cite: 98]. Su uso se vuelve indispensable cuando las líneas de cultivo superan los 100 metros de longitud o en lotes con desniveles topográficos pronunciados.
+La elección del emisor define el éxito del proyecto en lotes complejos. Mientras que los goteros tradicionales dependen directamente de las variaciones de presión, los **goteros autocompensantes** incorporan una membrana interna inteligente que se deforma al aumentar la presión, cerrándose levemente para garantizar un caudal constante. Su uso se vuelve indispensable cuando las líneas de cultivo superan los 100 metros de longitud o en lotes con desniveles topográficos pronunciados.
 
 ---
 
 ## La Evolución Subterránea (SDI): El Agua Donde Realmente Importa
 
-Llevar la tecnología un paso más allá implica enterrar los laterales portaemisores a una profundidad estratégica (usualmente entre 20 y 30 cm)[cite: 129, 133]. El **riego por goteo subterráneo (SDI)** elimina por completo la evaporación directa desde la superficie del suelo, reduce la presión de malezas al mantener la superficie seca y permite realizar labores mecánicas sin interferencias.
+Llevar la tecnología un paso más allá implica enterrar los laterales portaemisores a una profundidad estratégica (usualmente entre 20 y 30 cm). El **riego por goteo subterráneo (SDI)** elimina por completo la evaporación directa desde la superficie del suelo, reduce la presión de malezas al mantener la superficie seca y permite realizar labores mecánicas sin interferencias.
 
 ![Riego por goteo subterráneo en lote de maíz](/images/articulos/goteo-subterraneo.jpg)
 
@@ -42,7 +42,7 @@ Comprender cómo se mueve el agua bajo la superficie es una de las claves del di
 
 ## Fertirrigación y Monitoreo: El Aliado Invisible
 
-Uno de los mayores atractivos del goteo es su versatilidad para fusionar el riego con la nutrición vegetal (**fertirrigación**) mediante inyectores tipo Venturi o bombas dosificadoras[cite: 160, 169]. Nutrientes disueltos directo en la zona radicular maximizan la eficiencia y reducen drásticamente las pérdidas.
+Uno de los mayores atractivos del goteo es su versatilidad para fusionar el riego con la nutrición vegetal (**fertirrigación**) mediante inyectores tipo Venturi o bombas dosificadoras. Nutrientes disueltos directo en la zona radicular maximizan la eficiencia y reducen drásticamente las pérdidas.
 
 Sin embargo, tanta precisión exige un **monitoreo riguroso y mantenimiento preventivo**:
 1. **Control de presiones y caudales:** El uso de aforos volumétricos y caudalímetros permite detectar anomalías a tiempo.
