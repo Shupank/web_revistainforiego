@@ -1,5 +1,5 @@
 ---
-// Generamos la fecha actual forzando la zona horaria de Argentina (America/Argentina/Buenos_Aires)
+// Fecha inicial de respaldo (se muestra mientras carga y se actualiza en el navegador)
 const fechaActual = new Date().toLocaleDateString('es-AR', {
   timeZone: 'America/Argentina/Buenos_Aires',
   weekday: 'long',
@@ -17,8 +17,8 @@ const fechaFormateada = fechaActual.charAt(0).toUpperCase() + fechaActual.slice(
 		<div class="max-w-7xl mx-auto flex justify-between items-center">
 			<div class="flex items-center gap-4">
 				<span class="bg-emerald-600 text-white px-2 py-0.5 rounded font-bold uppercase text-[10px]">Edición Digital</span>
-				<!-- Fecha dinámica generada automáticamente -->
-				<span class="hidden sm:inline">{fechaFormateada}</span>
+				<!-- Fecha dinámica actualizada en el navegador -->
+				<span id="fecha-actual" class="hidden sm:inline">{fechaFormateada}</span>
 			</div>
 			<div class="flex items-center gap-3">
 				<a href="#contacto" class="open-contact-modal hover:text-white transition">Newsletter</a>
@@ -71,3 +71,17 @@ const fechaFormateada = fechaActual.charAt(0).toUpperCase() + fechaActual.slice(
 		</div>
 	</div>
 </header>
+
+<script>
+	const elFecha = document.getElementById('fecha-actual');
+	if (elFecha) {
+		const hoy = new Date().toLocaleDateString('es-AR', {
+			timeZone: 'America/Argentina/Buenos_Aires',
+			weekday: 'long',
+			year: 'numeric',
+			month: 'long',
+			day: 'numeric'
+		});
+		elFecha.textContent = hoy.charAt(0).toUpperCase() + hoy.slice(1);
+	}
+</script>
