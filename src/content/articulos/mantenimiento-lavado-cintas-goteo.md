@@ -60,8 +60,8 @@ En cintas de pared delgada, **evitá tiempos largos de contacto ácido o concent
 
 * **Prueba del frasco:** mezclá el agua de riego con el producto a ensayar en un frasco limpio y dejá en reposo 24 h. Si hay turbidez o precipitado, no inyectes sin revisar compatibilidad.
 * **Caudal de gotero:** `q (L/h) = [Volumen (cc) / Tiempo (s)] × 3,6`.
-* **La diferencia de presión entre el primer gotero de la linea y el ultimo debe ser menor al 20%.
-* **Coeficiente de Uniformidad (Christiansen):** `CU = (q_25% / q_a) × 100`, midiendo al menos 5 líneas por sector y 4 emisores por línea (valores orientativos > 80 % según diseño).
+* **Control de presión:** la diferencia de presión entre el primer gotero de la línea y el último debe ser menor al 20 %.
+* **Coeficiente de Uniformidad (Christiansen, CU):** `CU = [1 - (Σ |q_i - q_a|) / (n × q_a)] × 100`, donde `q_i` es el caudal de cada gotero medido, `q_a` es el caudal promedio de la muestra y `n` es el número total de emisores evaluados.
 * **Uniformidad de emisión (cuartil inferior, EU):** `EU = (q_25% / q_a) × 100`, donde `q_25%` es el caudal promedio del 25 % de los emisores con menor descarga y `q_a` es el caudal promedio general de la muestra, midiendo al menos 5 líneas por sector y 4 emisores por línea (valores orientativos > 80 % según diseño).
 
 
