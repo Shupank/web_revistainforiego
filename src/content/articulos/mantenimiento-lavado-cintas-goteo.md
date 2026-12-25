@@ -79,3 +79,7 @@ Mantener limpia la cinta solo resuelve la entrega uniforme; definir *cuándo* y 
 
 
 ¿Cómo manejás la purga y la limpieza de goteros en tu lote? Compartí tu experiencia o consultas en el perfil de **Factor Agua+** en LinkedIn.
+
+## Seguí leyendo en Factor Agua+
+- [Agentes de IA y robots en agricultura](/articulos/robots-agentes-ia-agricultura): por qué la verificación hidráulica manda sobre el tablero.
+- [Riego por goteo en Manfredi](/articulos/riego-goteo-manfredi): experiencia experimental y manejo en lote.

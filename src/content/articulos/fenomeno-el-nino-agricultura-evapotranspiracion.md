@@ -98,3 +98,6 @@ Para productores, asesores y responsables de gestión hídrica, combinar el pron
 - **NOAA / National Weather Service – Climate Prediction Center (CPC):** *El Niño/Oscilación del Sur (ENSO) – Discusión Diagnóstica*, emitida el 12 de noviembre de 2026 (traducción NWS-WFO San Juan).
 - **Oficina de Riesgo Agropecuario (ORA) – Secretaría de Agricultura, Ganadería y Pesca de la Nación:** *Impacto del fenómeno El Niño – Oscilación del Sur (ENOS) en los rendimientos de los cultivos extensivos (1980–2023)*.
 - **Dirección de Estimaciones Agrícolas (DEAG):** Series históricas departamentales de superficie sembrada, cosechada, producción y rendimiento (datosestimaciones.magyp.gob.ar).
+## Seguí leyendo en Factor Agua+
+- [Efecto El Niño, eficiencia de riego y márgenes](/articulos/efecto-nino-eficiencia-riego-margenes): balance hídrico durante el ciclo y respuesta del riego deficitario.
+- [Mantenimiento y lavado de cintas de goteo](/articulos/mantenimiento-lavado-cintas-goteo): diferenciales de presión, filtrado y uniformidad cuando sube la demanda.

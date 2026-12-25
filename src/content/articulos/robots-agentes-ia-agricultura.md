@@ -113,4 +113,8 @@ Como referencia práctica —alineada con nuestra guía sobre [mantenimiento de 
 
 ![Cabezal de riego con tablero de control, caudalímetro, hidrociclón y filtro de anillos](/images/articulos/cabezal-hidraulico-control.jpg)
 
+## Seguí leyendo en Factor Agua+
+- [Mantenimiento y lavado de cintas de goteo](/articulos/mantenimiento-lavado-cintas-goteo): evitar obturaciones y caídas de presión.
+- [Radiografía del riego en Argentina](/articulos/radiografia-del-riego-en-argentina): escala, infraestructura y límites reales de expansión.
+
 

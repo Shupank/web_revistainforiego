@@ -183,3 +183,7 @@ Vidal, P. I. (Ed.), Jara, J., Fichet, T., & Ferreyra, R. (2019). *Fertirrigació
 Wang, H., Zhou, Q., Zou, L., Shao, J., & Huang, G. (2026). *Effects of drip fertigation on sugarcane yield, soil fertility, and comprehensive benefits in dry sloping land of red soil*. Chinese Journal of Eco-Agriculture.
 
 Zheng, Q., Song, P., Feng, J., Wang, X., Han, S., et al. (2025). *Optimizing water-fertilizer synergy in vegetable-type Brassica napus L.: Effects of split fertilization on crop performance and resource use efficiency*. Agricultural Water Management, 110016.
+
+## Seguí leyendo en Factor Agua+
+- [Monitoreo de humedad de suelo y tecnología](/articulos/monitoreo-humedad-suelo-tecnologia): criterios de campo para calibrar láminas.
+- [Fertirrigación de precisión](/articulos/fertirrigacion-precision): compatibilidad química y uniformidad en el emisores.

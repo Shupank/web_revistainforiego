@@ -47,3 +47,4 @@ El sistema de riego argentino enfrenta cuellos de botella históricos que limita
 3. **Debilidad Institucional y Datos Escasos:** Persiste una limitada capacidad de gestión del recurso hídrico en organismos provinciales, sumada a una escasez de investigación y monitoreo sistematizado a escala nacional.
 
 Superar estas barreras no es solo una cuestión de optimizar costos operativos, sino un imperativo estratégico para garantizar la resiliencia de la producción agropecuaria frente al cambio climático y consolidar el desarrollo federal de nuestras regiones.
+

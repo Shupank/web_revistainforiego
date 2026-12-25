@@ -49,3 +49,6 @@ Sin embargo, tanta precisión exige un **monitoreo riguroso y mantenimiento prev
 2. **Prevención de obturaciones:** El talón de Aquiles del goteo son las obstrucciones físicas (arenas), biológicas (algas, bacterias) o químicas (precipitados de carbonato cálcico y hierro cuando el pH supera 7.5). Una correcta selección de filtros de grava, hidrociclones, mallas o anillos, sumada a lavados periódicos de laterales, garantiza la vida útil del sistema.
 
 Implementar y gestionar profesionalmente el riego por goteo transforma la incertidumbre climática en previsibilidad productiva, demostrando que en la agricultura moderna, **innovar con el agua es sinónimo de rentabilidad y sostenibilidad.**
+## Seguí leyendo en Factor Agua+
+- [Monitoreo de humedad de suelo y tecnología](/articulos/monitoreo-humedad-suelo-tecnologia): criterios de campo para calibrar láminas.
+- [Fertirrigación de precisión](/articulos/fertirrigacion-precision): compatibilidad química y uniformidad en los emisores.

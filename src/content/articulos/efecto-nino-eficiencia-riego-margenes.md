@@ -52,3 +52,6 @@ A esto se suma la ecuación de precios y costos. Sule et al. (2026) integraron l
 * Singh, J., Singh, M. J., Yousuf, A., Singh, V., & Batra, C. (2027). *Improving soil water balance and water productivity in a maize-wheat cropping system through deficit irrigation and mulching under limited water conditions in north-western India*. **Irrigation Science**, 45(1), 16.
 * Sule, B., Kalocsai, R., Kubina, L., Vamos, O., & Gombkoto, N. (2026). *Economic optimization of irrigation decisions using water productivity for crop selection in western Transdanubia*. **Scientific Reports**, 16(1), 34709.
 * Datos locales y estadísticas nacionales: Censo Nacional Agropecuario (CNA 2018), Instituto Nacional de Tecnología Agropecuaria (INTA Barrow, campaña 2024/25) y Bolsa de Comercio de Rosario (BCR).
+## Seguí leyendo en Factor Agua+
+- [Fenómeno El Niño, agricultura y evapotranspiración](/articulos/fenomeno-el-nino-agricultura-evapotranspiracion): contexto climático y demanda atmosférica.
+- [Viabilidad económica del riego complementario en el sudoeste bonaerense](/articulos/viabilidad-economica-riego-complementario-sudoeste-bonaerense): cuándo cierra el número en sistemas complementarios.
