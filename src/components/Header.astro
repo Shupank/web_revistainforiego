@@ -34,9 +34,27 @@ const fechaFormateada = fechaActual.charAt(0).toUpperCase() + fechaActual.slice(
 			<img src="/images/logo-factor-agua.jpg" alt="Factor Agua" class="h-20 sm:h-24 w-auto object-contain" />
 		</a>
 
-		<!-- Botón Suscribir -->
+		<!-- Acciones: Buscar + Suscribir -->
 		<div class="flex items-center gap-3">
-			<a href="#contacto" class="open-contact-modal bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase px-5 py-2.5 rounded transition shadow-sm">
+			<button
+				id="open-search-modal"
+				type="button"
+				aria-label="Abrir buscador de artículos"
+				aria-haspopup="dialog"
+				aria-controls="search-modal"
+				class="inline-flex items-center gap-2 border border-slate-300 hover:border-emerald-600 bg-white hover:bg-slate-50 text-slate-700 hover:text-emerald-700 font-semibold text-xs uppercase px-4 py-2.5 rounded transition shadow-sm cursor-pointer"
+			>
+				<svg class="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+					<circle cx="11" cy="11" r="8"></circle>
+					<path d="m21 21-4.35-4.35"></path>
+				</svg>
+				<span>Buscar</span>
+			</button>
+
+			<a
+				href="#contacto"
+				class="open-contact-modal bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase px-5 py-2.5 rounded transition shadow-sm"
+			>
 				Suscribirse
 			</a>
 		</div>
@@ -49,7 +67,7 @@ const fechaFormateada = fechaActual.charAt(0).toUpperCase() + fechaActual.slice(
 			<nav class="flex space-x-6 text-xs font-bold uppercase tracking-wider text-slate-700 whitespace-nowrap">
 				<a href="/" class="hover:text-emerald-600 transition">Portada</a>
 				<a href="/categorias/riego-agricola" class="hover:text-emerald-600 transition">Riego Agrícola</a>
-				<a href="/categorias/tecnologia-agtech" class="hover:text-emerald-600 transition">Tecnología & AgTech</a>
+				<a href="/categorias/tecnologia-agtech" class="hover:text-emerald-600 transition">Tecnología &amp; AgTech</a>
 				<a href="/categorias/sostenibilidad" class="hover:text-emerald-600 transition">Sostenibilidad</a>
 				<a href="/categorias/regionales" class="hover:text-emerald-600 transition">Regionales</a>
 				<a href="/categorias/clima-y-suelos" class="hover:text-emerald-600 transition">Clima y Suelos</a>
@@ -62,7 +80,7 @@ const fechaFormateada = fechaActual.charAt(0).toUpperCase() + fechaActual.slice(
 			<nav class="flex flex-wrap justify-center lg:justify-start items-center gap-x-6 gap-y-2 py-3 text-xs font-bold uppercase tracking-wider text-slate-700">
 				<a href="/" class="hover:text-emerald-600 transition py-1">Portada</a>
 				<a href="/categorias/riego-agricola" class="hover:text-emerald-600 transition py-1">Riego Agrícola</a>
-				<a href="/categorias/tecnologia-agtech" class="hover:text-emerald-600 transition py-1">Tecnología & AgTech</a>
+				<a href="/categorias/tecnologia-agtech" class="hover:text-emerald-600 transition py-1">Tecnología &amp; AgTech</a>
 				<a href="/categorias/sostenibilidad" class="hover:text-emerald-600 transition py-1">Sostenibilidad</a>
 				<a href="/categorias/regionales" class="hover:text-emerald-600 transition py-1">Regionales</a>
 				<a href="/categorias/clima-y-suelos" class="hover:text-emerald-600 transition py-1">Clima y Suelos</a>
@@ -72,16 +90,216 @@ const fechaFormateada = fechaActual.charAt(0).toUpperCase() + fechaActual.slice(
 	</div>
 </header>
 
-<script>
-	const elFecha = document.getElementById('fecha-actual');
-	if (elFecha) {
-		const hoy = new Date().toLocaleDateString('es-AR', {
-			timeZone: 'America/Argentina/Buenos_Aires',
-			weekday: 'long',
-			year: 'numeric',
-			month: 'long',
-			day: 'numeric'
-		});
-		elFecha.textContent = hoy.charAt(0).toUpperCase() + hoy.slice(1);
-	}
+<!-- Modal de búsqueda -->
+<div
+	id="search-modal"
+	role="dialog"
+	aria-modal="true"
+	aria-labelledby="search-modal-title"
+	class="fixed inset-0 z-[60] hidden items-start justify-center bg-slate-900/60 backdrop-blur-sm px-4 pt-20"
+>
+	<div class="w-full max-w-2xl rounded-xl border border-slate-200 bg-white shadow-2xl overflow-hidden">
+		<div class="flex items-center gap-3 border-b border-slate-200 px-4 py-3">
+			<svg class="w-5 h-5 text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+				<circle cx="11" cy="11" r="8"></circle>
+				<path d="m21 21-4.35-4.35"></path>
+			</svg>
+			<label id="search-modal-title" for="search-modal-input" class="sr-only">Buscar artículos</label>
+			<input
+				id="search-modal-input"
+				type="search"
+				autocomplete="off"
+				placeholder="Buscar notas (ej. goteo, El Niño, suelos, costos)..."
+				class="w-full bg-transparent text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
+			/>
+			<button
+				id="close-search-modal"
+				type="button"
+				aria-label="Cerrar buscador"
+				class="rounded px-2 py-1 text-xs font-semibold text-slate-500 hover:bg-slate-100 hover:text-slate-800 transition cursor-pointer"
+			>
+				Esc
+			</button>
+		</div>
+
+		<div id="search-modal-status" class="px-4 py-2 text-xs text-slate-500 bg-slate-50 border-b border-slate-100">
+			Escribí para filtrar notas de Factor Agua+.
+		</div>
+
+		<ul id="search-modal-results" class="max-h-96 overflow-y-auto divide-y divide-slate-100"></ul>
+	</div>
+</div>
+
+<script is:inline>
+	(() => {
+		const initHeader = () => {
+			const elFecha = document.getElementById('fecha-actual');
+			if (elFecha) {
+				const hoy = new Date().toLocaleDateString('es-AR', {
+					timeZone: 'America/Argentina/Buenos_Aires',
+					weekday: 'long',
+					year: 'numeric',
+					month: 'long',
+					day: 'numeric'
+				});
+				elFecha.textContent = hoy.charAt(0).toUpperCase() + hoy.slice(1);
+			}
+
+			const openBtn = document.getElementById('open-search-modal');
+			const closeBtn = document.getElementById('close-search-modal');
+			const modal = document.getElementById('search-modal');
+			const input = document.getElementById('search-modal-input');
+			const statusEl = document.getElementById('search-modal-status');
+			const resultsEl = document.getElementById('search-modal-results');
+
+			if (!openBtn || !closeBtn || !modal || !input || !statusEl || !resultsEl) return;
+			if (modal.dataset.bound === 'true') return;
+			modal.dataset.bound = 'true';
+
+			let articles = [];
+			let isLoaded = false;
+			let isLoading = false;
+
+			const normalize = (value) =>
+				String(value || '')
+					.normalize('NFD')
+					.replace(/[\u0300-\u036f]/g, '')
+					.toLowerCase()
+					.trim();
+
+			const escapeHtml = (value) =>
+				String(value || '')
+					.replace(/&/g, '&amp;')
+					.replace(/</g, '&lt;')
+					.replace(/>/g, '&gt;')
+					.replace(/"/g, '&quot;');
+
+			const ensureIndex = async () => {
+				if (isLoaded || isLoading) return;
+				isLoading = true;
+				statusEl.textContent = 'Cargando índice de artículos...';
+				try {
+					const res = await fetch('/search.json');
+					if (!res.ok) throw new Error('Error al cargar /search.json');
+					const data = await res.json();
+					articles = Array.isArray(data) ? data : [];
+					isLoaded = true;
+					statusEl.textContent = articles.length + ' notas disponibles. Escribí para buscar.';
+				} catch {
+					statusEl.textContent = 'No se pudo cargar el índice de búsqueda.';
+				} finally {
+					isLoading = false;
+				}
+			};
+
+			const renderResults = (query) => {
+				const q = normalize(query);
+				if (!q) {
+					resultsEl.innerHTML = '';
+					statusEl.textContent = isLoaded
+						? articles.length + ' notas disponibles. Escribí para buscar.'
+						: 'Escribí para filtrar notas de Factor Agua+.';
+					return;
+				}
+
+				const terms = q.split(/\s+/);
+				const matches = articles.filter((item) => {
+					const haystack = normalize(
+						(item.title || '') + ' ' + (item.excerpt || '') + ' ' + (item.category || '')
+					);
+					return terms.every((t) => haystack.includes(t));
+				});
+
+				if (matches.length === 0) {
+					resultsEl.innerHTML = '';
+					statusEl.textContent = 'Sin resultados para "' + query + '".';
+					return;
+				}
+
+				statusEl.textContent =
+					matches.length + ' resultado' + (matches.length === 1 ? '' : 's') + ' para "' + query + '".';
+
+				resultsEl.innerHTML = matches
+					.slice(0, 12)
+					.map((item) => {
+						const url = escapeHtml(item.url || '/articulos/' + (item.slug || ''));
+						const title = escapeHtml(item.title || 'Artículo');
+						const excerpt = escapeHtml(item.excerpt || '');
+						const category = escapeHtml(item.category || '');
+						return (
+							'<li>' +
+							'<a href="' + url + '" class="block px-4 py-3 hover:bg-emerald-50/70 transition">' +
+							'<div class="flex items-center justify-between gap-3">' +
+							'<span class="font-semibold text-sm text-slate-900">' + title + '</span>' +
+							(category
+								? '<span class="shrink-0 rounded bg-emerald-100 px-2 py-0.5 text-[10px] font-bold uppercase text-emerald-700">' + category + '</span>'
+								: '') +
+							'</div>' +
+							(excerpt ? '<p class="mt-1 text-xs text-slate-600 line-clamp-2">' + excerpt + '</p>' : '') +
+							'</a>' +
+							'</li>'
+						);
+					})
+					.join('');
+			};
+
+			const openModal = async () => {
+				modal.classList.remove('hidden');
+				modal.classList.add('flex');
+				await ensureIndex();
+				renderResults(input.value);
+				requestAnimationFrame(() => input.focus());
+			};
+
+			const closeModal = () => {
+				modal.classList.add('hidden');
+				modal.classList.remove('flex');
+				openBtn.focus();
+			};
+
+			openBtn.addEventListener('click', openModal);
+			closeBtn.addEventListener('click', closeModal);
+
+			modal.addEventListener('click', (event) => {
+				if (event.target === modal) closeModal();
+			});
+
+			input.addEventListener('input', () => renderResults(input.value));
+
+			if (!window.__factorAguaSearchKeyBound) {
+				window.__factorAguaSearchKeyBound = true;
+				document.addEventListener('keydown', (event) => {
+					const currentModal = document.getElementById('search-modal');
+					const currentInput = document.getElementById('search-modal-input');
+					const currentOpenBtn = document.getElementById('open-search-modal');
+					if (!currentModal || !currentInput) return;
+
+					const target = event.target;
+					const isTyping =
+						target instanceof HTMLElement &&
+						(target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+
+					if (event.key === 'Escape' && !currentModal.classList.contains('hidden')) {
+						event.preventDefault();
+						currentModal.classList.add('hidden');
+						currentModal.classList.remove('flex');
+						currentOpenBtn?.focus();
+					} else if (event.key === '/' && !isTyping && currentModal.classList.contains('hidden')) {
+						event.preventDefault();
+						currentModal.classList.remove('hidden');
+						currentModal.classList.add('flex');
+						currentOpenBtn?.click();
+						requestAnimationFrame(() => currentInput.focus());
+					}
+				});
+			}
+		};
+
+		if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', initHeader, { once: true });
+		} else {
+			initHeader();
+		}
+		document.addEventListener('astro:page-load', initHeader);
+	})();
 </script>
