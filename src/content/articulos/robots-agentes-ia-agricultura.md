@@ -106,7 +106,7 @@ La obstrucción de filtros y emisores, las variaciones de presión, las fugas y 
 
 En el cabezal, los **hidrociclones** y los **filtros de anillos o malla** cumplen funciones distintas: el hidrociclón separa principalmente partículas minerales por fuerza centrífuga, mientras que el filtro de anillos o malla retiene partículas a través del elemento filtrante.
 
-Como referencia práctica —alineada con nuestra guía sobre [mantenimiento de cintas de goteo](/articulos/cintas-de-goteo-como-alargar-su-vida-util)—, el retrolavado debe decidirse por **diferencial de presión**: valores orientativos de **0,3–0,5 bar en filtros de anillos y malla**, y **0,5–0,6 bar en filtros de arena** (ajustando siempre según la ficha técnica del fabricante).
+Como referencia práctica —alineada con nuestra guía sobre [mantenimiento de cintas de goteo](/articulos/mantenimiento-lavado-cintas-goteo)—, el retrolavado debe decidirse por **diferencial de presión**: valores orientativos de **0,3–0,5 bar en filtros de anillos y malla**, y **0,5–0,6 bar en filtros de arena** (ajustando siempre según la ficha técnica del fabricante).
 
 > **Ejemplo rápido — "El sistema registró 2 horas de riego. ¿Cuántos milímetros llegaron?"**
 > Un programador que solo contabiliza tiempo abierto puede dar por cumplido el turno de 2 horas. Si los filtros superaron el diferencial tolerable sin retrolavar, si una válvula no abrió por completo o si parte de los goteros está parcialmente obturada, el caudal real cae por debajo del nominal y la lámina efectiva en la raíz será menor —y despareja— que la registrada en pantalla.
